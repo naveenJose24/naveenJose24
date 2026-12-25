@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://naveenjose.qzz.io/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B99FC&center=true&vCenter=true&width=520&lines=Flutter+%7C+Android+%7C+iOS;AI-powered+mobile+apps;Clean+Architecture+%2B+BLoC;Payments%2C+real-time+chat+%26+WebRTC;Open-source+Flutter+packages+on+pub.dev" alt="Typing summary"/></a>
+  <a href="https://naveen.appgenie.in/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=3B99FC&center=true&vCenter=true&width=520&lines=Flutter+%7C+Android+%7C+iOS;AI-powered+mobile+apps;Clean+Architecture+%2B+BLoC;Payments%2C+real-time+chat+%26+WebRTC;Open-source+Flutter+packages+on+pub.dev" alt="Typing summary"/></a>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://naveenjose.qzz.io/"><img src="https://img.shields.io/badge/Portfolio-naveenjose.qzz.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://naveen.appgenie.in/"><img src="https://img.shields.io/badge/Portfolio-naveen.appgenie.in-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/naveen-jose-377229145"><img src="https://img.shields.io/badge/LinkedIn-Naveen%20Jose-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://pub.dev/publishers/naveenjose.online/packages"><img src="https://img.shields.io/badge/pub.dev-Packages-0175C2?style=flat-square&logo=dart&logoColor=white" alt="pub.dev packages"/></a>
 </p>
@@ -32,6 +32,14 @@ Senior Flutter Developer with **5+ years** of experience shipping cross-platform
 - 💳 Payment integrations: **Stripe**, **Razorpay**, **Tamara**, in-app purchases and **WalletConnect**
 - ⚡ Real-time systems: **WebSockets**, **XMPP**, **Socket.IO** and **WebRTC**
 - 🚀 Delivery: Jenkins CI/CD and Shorebird over-the-air updates
+
+I run [AppGenie](https://appgenie.in/), a mobile app studio for the UAE and India. Our own apps:
+
+- [PayPilot](https://appgenie.in/apps/paypilot): expense and subscription tracker for iPhone
+- [BarbellFit](https://appgenie.in/apps/barbellfit): gym workout log and calorie tracker
+- [Attendly](https://appgenie.in/apps/attendly): attendance tracker for college students
+- [Kids Games](https://appgenie.in/apps/kids-games): learning games for ages 4 to 10
+- [StoreShots](https://appgenie.in/apps/storeshots): free App Store and Google Play screenshot maker
 
 ## Tech stack
 
@@ -139,5 +147,5 @@ Senior Flutter Developer with **5+ years** of experience shipping cross-platform
 ---
 
 <p align="center">
-  More work and case studies at <a href="https://naveenjose.qzz.io/">naveenjose.qzz.io</a>
+  More work and case studies at <a href="https://naveen.appgenie.in/">naveen.appgenie.in</a>
 </p>
